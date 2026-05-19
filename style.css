@@ -1,0 +1,39 @@
+
+.karta{
+    background-color: lightgray;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 50px auto;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.tresc{
+    text-align: left;
+}
+.ciemny-motyw{
+    background-color: #222;
+    color: white;
+}
+.profilowe{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    
+}
+.przycisk{
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.przycisk:hover{
+    background-color: darkgray;
+}
+h1{
+    color: blue;
+    font-size: 40px;
+}
